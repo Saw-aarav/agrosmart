@@ -6,3 +6,10 @@ matplotlib
 seaborn
 jupyter
 joblib
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+torch
+torchvision
+
