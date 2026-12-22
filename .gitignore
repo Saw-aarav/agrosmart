@@ -14,3 +14,44 @@ models/**/*.joblib
 .env
 .vscode/
 .DS_Store
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Frontend dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Build files
+build/
+dist/
+
+# Dataset files
+data/plant_disease/
+data/raw/
+
+# Model checkpoints and weights
+*.pth
+*.pt
+*.h5
+
+# IDE settings
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
