@@ -63,21 +63,57 @@ function App() {
 
       <nav className="navbar">
         <h2>🌱 AgroSmart</h2>
-        <span>AI-Powered Smart Agriculture</span>
+
+        <div className="nav-links">
+          <a href="#home">Home</a>
+          <a href="#features">Features</a>
+          <a href="#disease-detection">Disease Detection</a>
+        </div>
       </nav>
 
       <main className="container">
+        <section className="hero" id="home">
+          <h1>Smart Farming Starts Here 🌱</h1>
 
-        <section className="hero">
-          <h1>Plant Disease Detection</h1>
           <p>
-            Upload a plant leaf image and let AI help identify
-            possible plant diseases.
+            Empowering farmers with Artificial Intelligence
+            and Machine Learning.
+          </p>
+
+          <p>
+            Make smarter farming decisions with AgroSmart.
           </p>
         </section>
 
-        <section className="upload-card">
+        <section className="features" id="features">
 
+          <div className="feature-card">
+            <span>🌾</span>
+            <h3>Crop Recommendation</h3>
+            <p>Find suitable crops using soil and weather data.</p>
+          </div>
+
+          <div className="feature-card">
+            <span>🍃</span>
+            <h3>Plant Disease Detection</h3>
+            <p>Identify possible plant diseases using AI.</p>
+          </div>
+
+          <div className="feature-card">
+            <span>🌤️</span>
+            <h3>Weather Information</h3>
+            <p>Get weather information for farming decisions.</p>
+          </div>
+
+          <div className="feature-card">
+            <span>💧</span>
+            <h3>Smart Irrigation</h3>
+            <p>Plan irrigation according to crop requirements.</p>
+          </div>
+
+        </section>
+
+        <section className="upload-card" id="disease-detection">  
           <h2>Upload Leaf Image</h2>
 
           <label htmlFor="image-upload" className="upload-area">
